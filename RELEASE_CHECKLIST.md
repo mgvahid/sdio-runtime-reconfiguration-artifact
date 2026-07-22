@@ -17,7 +17,7 @@
 
 ## Pending before Zenodo publication
 
-- [ ] Zenodo DOI pending; replace ZENODO-DOI-TO-BE-MINTED in CITATION.cff and
+- [ ] Zenodo DOI: https://doi.org/10.5281/zenodo.21498860; replace 10.5281/zenodo.21498860 in CITATION.cff and
   .zenodo.json after reservation or publication.
 - [ ] Confirm Mohammad's family name and preferred citation spelling.
 - [x] Complete author list and order recorded in CITATION.cff and .zenodo.json,
