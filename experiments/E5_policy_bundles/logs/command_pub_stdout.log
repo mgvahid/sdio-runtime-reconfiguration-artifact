@@ -1,0 +1,675 @@
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: APPLY_COMM_PROFILE COMMAND_SAFE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE COMMAND_SAFE')
+
+
+--- CMD: SET_CONTROLLER PID ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER PID')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: APPLY_COMM_PROFILE NORMAL ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE NORMAL')
+
+
+--- CMD: SET_CONTROLLER MPC ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER MPC')
+
+
+--- CMD: REGISTER_MODEL E5_MODEL_A 0.895 0.093 0.200 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='REGISTER_MODEL E5_MODEL_A 0.895 0.093 0.200')
+
+
+--- CMD: ACTIVATE_MODEL E5_MODEL_A ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='ACTIVATE_MODEL E5_MODEL_A')
+
+
+--- CMD: BIND_CONTROLLER_MODEL MPC E5_MODEL_A ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='BIND_CONTROLLER_MODEL MPC E5_MODEL_A')
+
+
+--- CMD: SHOW_MODEL_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MODEL_DEBUG')
+
+
+--- CMD: SHOW_BINDING ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_BINDING')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SET_TARGET 70 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 70')
+
+
+--- CMD: SET_CONTROL ON ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: APPLY_COMM_PROFILE NORMAL ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE NORMAL')
+
+
+--- CMD: SET_CONTROLLER PID ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER PID')
+
+
+--- CMD: UNLOAD_UPLOADED_PID_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='UNLOAD_UPLOADED_PID_RUNTIME')
+
+
+--- CMD: BEGIN_PACKAGE E5_UPLOADED_SMOOTH 139 6796 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='BEGIN_PACKAGE E5_UPLOADED_SMOOTH 139 6796')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 0 0061736d0100000001080160037f7f7f017f030201000504010101010607017f0141800c0b071e02066d656d6f727902 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 0 0061736d0100000001080160037f7f7f017f030201000504010101010607017f0141800c0b071e02066d656d6f727902')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 48 0011636f6e74726f6c6c65725f75706461746500000a440142000240200141014e0d0041000f0b200241056a2002417b ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 48 0011636f6e74726f6c6c65725f75706461746500000a440142000240200141014e0d0041000f0b200241056a2002417b')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 96 6a2002200120006b22014178481b200141084a1b2202412d2002412d4a1b220241e400200241e400491b0b ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 96 6a2002200120006b22014178481b200141084a1b2202412d2002412d4a1b220241e400200241e400491b0b')
+
+
+--- CMD: END_PACKAGE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='END_PACKAGE')
+
+
+--- CMD: SHOW_PACKAGE_UPLOAD ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PACKAGE_UPLOAD')
+
+
+--- CMD: SHOW_UPLOADED_PACKAGE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_UPLOADED_PACKAGE')
+
+
+--- CMD: LOAD_UPLOADED_PID_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='LOAD_UPLOADED_PID_RUNTIME')
+
+
+--- CMD: CHECK_UPLOADED_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='CHECK_UPLOADED_RUNTIME')
+
+
+--- CMD: SET_CONTROLLER UPLOADED_PID ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER UPLOADED_PID')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SET_TARGET 70 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 70')
+
+
+--- CMD: SET_CONTROL ON ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: APPLY_COMM_PROFILE NORMAL ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE NORMAL')
+
+
+--- CMD: SET_CONTROLLER PID ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER PID')
+
+
+--- CMD: UNLOAD_UPLOADED_PID_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='UNLOAD_UPLOADED_PID_RUNTIME')
+
+
+--- CMD: BEGIN_PACKAGE E5_UPLOADED_DEADBAND 198 9646 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='BEGIN_PACKAGE E5_UPLOADED_DEADBAND 198 9646')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 0 0061736d0100000001080160037f7f7f017f030201000504010101010607017f0141800c0b071e02066d656d6f727902 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 0 0061736d0100000001080160037f7f7f017f030201000504010101010607017f0141800c0b071e02066d656d6f727902')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 48 0011636f6e74726f6c6c65725f75706461746500000a7f017d000240200141014e0d0041000f0b0240200120006b2201 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 48 0011636f6e74726f6c6c65725f75706461746500000a7f017d000240200141014e0d0041000f0b0240200120006b2201')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 96 2001411f7522006a20007341064b0d00200241e400200241e400481b22014100200141004a1b0f0b024020014101480d ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 96 2001411f7522006a20007341064b0d00200241e400200241e400481b22014100200141004a1b0f0b024020014101480d')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 144 00200241dc00200241dc00481b22014178200141784a1b41086a0f0b200241ec00200241ec00481b2201410820014108 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 144 00200241dc00200241dc00481b22014178200141784a1b41086a0f0b200241ec00200241ec00481b2201410820014108')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 192 4a1b41786a0b ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 192 4a1b41786a0b')
+
+
+--- CMD: END_PACKAGE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='END_PACKAGE')
+
+
+--- CMD: SHOW_PACKAGE_UPLOAD ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PACKAGE_UPLOAD')
+
+
+--- CMD: SHOW_UPLOADED_PACKAGE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_UPLOADED_PACKAGE')
+
+
+--- CMD: LOAD_UPLOADED_PID_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='LOAD_UPLOADED_PID_RUNTIME')
+
+
+--- CMD: CHECK_UPLOADED_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='CHECK_UPLOADED_RUNTIME')
+
+
+--- CMD: SET_CONTROLLER UPLOADED_PID ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER UPLOADED_PID')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SET_TARGET 70 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 70')
+
+
+--- CMD: SET_CONTROL ON ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: APPLY_COMM_PROFILE NORMAL ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE NORMAL')
+
+
+--- CMD: SET_CONTROLLER PID ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER PID')
+
+
+--- CMD: UNLOAD_UPLOADED_PID_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='UNLOAD_UPLOADED_PID_RUNTIME')
+
+
+--- CMD: BEGIN_PACKAGE E5_UPLOADED_STICTION 223 9517 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='BEGIN_PACKAGE E5_UPLOADED_STICTION 223 9517')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 0 0061736d0100000001080160037f7f7f017f030201000504010101010607017f0141800c0b071e02066d656d6f727902 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 0 0061736d0100000001080160037f7f7f017f030201000504010101010607017f0141800c0b071e02066d656d6f727902')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 48 0011636f6e74726f6c6c65725f75706461746500000a970101940101017f0240200141014e0d0041000f0b0240024020 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 48 0011636f6e74726f6c6c65725f75706461746500000a970101940101017f0240200141014e0d0041000f0b0240024020')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 96 0041074a0d0041d5002103200141144b0d010b02400240200120006b2201410b480d002002410a6a21010c010b024020 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 96 0041074a0d0041d5002103200141144b0d010b02400240200120006b2201410b480d002002410a6a21010c010b024020')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 144 0141754a0d00200241786a21010c010b024020014104480d00200241036a21010c010b2002417d6a20022001417d481b ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 144 0141754a0d00200241786a21010c010b024020014104480d00200241036a21010c010b2002417d6a20022001417d481b')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 192 21010b20014128200141284a1b220141e400200141e400491b21030b20030b ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 192 21010b20014128200141284a1b220141e400200141e400491b21030b20030b')
+
+
+--- CMD: END_PACKAGE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='END_PACKAGE')
+
+
+--- CMD: SHOW_PACKAGE_UPLOAD ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PACKAGE_UPLOAD')
+
+
+--- CMD: SHOW_UPLOADED_PACKAGE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_UPLOADED_PACKAGE')
+
+
+--- CMD: LOAD_UPLOADED_PID_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='LOAD_UPLOADED_PID_RUNTIME')
+
+
+--- CMD: CHECK_UPLOADED_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='CHECK_UPLOADED_RUNTIME')
+
+
+--- CMD: SET_CONTROLLER UPLOADED_PID ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER UPLOADED_PID')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SET_TARGET 70 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 70')
+
+
+--- CMD: SET_CONTROL ON ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+

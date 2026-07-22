@@ -1,0 +1,191 @@
+digraph SDIO_MCU_Firmware_Architecture {
+  graph [
+    rankdir=LR,
+    fontsize=18,
+    labelloc="t",
+    label="Fig. 2 — SDIO MCU Firmware Architecture",
+    splines=polyline,
+    nodesep=0.55,
+    ranksep=0.75
+  ];
+
+  node [
+    shape=rect,
+    style="rounded,filled",
+    fontname="Helvetica",
+    fontsize=11,
+    margin=0.12
+  ];
+
+  edge [
+    fontname="Helvetica",
+    fontsize=10,
+    arrowsize=0.8
+  ];
+
+  encoder [
+    label="Encoder / Sensor Input",
+    fillcolor="#E8F0FE"
+  ];
+
+  sensing [
+    label="Sensing Update\nmeasured speed\nfiltered speed",
+    fillcolor="#E8F0FE"
+  ];
+
+  context [
+    label="Runtime Context\nspeed, target, duty\nneighbor state\nDMPC flag",
+    fillcolor="#E6F4EA"
+  ];
+
+  subgraph cluster_control {
+    label="Control Service";
+    style="rounded,filled";
+    color="#B7D7B7";
+    fillcolor="#F1F8F1";
+    fontname="Helvetica";
+    fontsize=13;
+
+    ctrl_select [
+      label="Controller Selection\nrequested/current mode",
+      fillcolor="#FFF7E6"
+    ];
+
+    pid [
+      label="Native PID",
+      fillcolor="#FFF7E6"
+    ];
+
+    mpc [
+      label="Native MPC\nuses bound model",
+      fillcolor="#FFF7E6"
+    ];
+
+    wasm [
+      label="Uploaded WASM Controller\nWAMR instance\ncurrent ABI",
+      fillcolor="#FFF7E6"
+    ];
+
+    safety [
+      label="Safety Gate\nif CONTROL=0 → DUTY=0",
+      fillcolor="#FCE8E6"
+    ];
+
+    actuator [
+      label="PWM Actuator Output",
+      fillcolor="#FCE8E6"
+    ];
+  }
+
+  subgraph cluster_runtime {
+    label="Runtime Management";
+    style="rounded,filled";
+    color="#D7BDE2";
+    fillcolor="#F8F1FA";
+    fontname="Helvetica";
+    fontsize=13;
+
+    ctrlreg [
+      label="Controller Registry\nPID / MPC / UPLOADED_PID",
+      fillcolor="#F3E8FD"
+    ];
+
+    modelreg [
+      label="Model Registry\nname, a, b, alpha",
+      fillcolor="#F3E8FD"
+    ];
+
+    binding [
+      label="MPC Binding\ncontroller → model",
+      fillcolor="#F3E8FD"
+    ];
+
+    package [
+      label="Package Manager\nRAM buffer\nchecksum validation",
+      fillcolor="#F3E8FD"
+    ];
+
+    wamr_mgmt [
+      label="WAMR Loader\ninstantiate / validate\ncontroller_update export",
+      fillcolor="#F3E8FD"
+    ];
+
+    profiles [
+      label="Communication Profiles\nCOMMAND_SAFE / NORMAL / DMPC",
+      fillcolor="#F3E8FD"
+    ];
+  }
+
+  subgraph cluster_comm {
+    label="micro-ROS Communication";
+    style="rounded,filled";
+    color="#F6C667";
+    fillcolor="#FFF8E1";
+    fontname="Helvetica";
+    fontsize=13;
+
+    config [
+      label="/sdio/mcuXX/config_cmd\ncommands",
+      fillcolor="#FFF7E6"
+    ];
+
+    event [
+      label="/sdio/mcuXX/event\nstatus/events",
+      fillcolor="#FFF7E6"
+    ];
+
+    telemetry [
+      label="/sdio/mcuXX/telemetry\nCSV state stream",
+      fillcolor="#FFF7E6"
+    ];
+
+    prediction [
+      label="/sdio/mcuXX/prediction\nprediction stream",
+      fillcolor="#FFF7E6"
+    ];
+
+    neighbor [
+      label="neighbor prediction subscriber\nupdates runtime context",
+      fillcolor="#FFF7E6"
+    ];
+  }
+
+  encoder -> sensing;
+  sensing -> context;
+  context -> ctrl_select;
+
+  ctrl_select -> pid;
+  ctrl_select -> mpc;
+  ctrl_select -> wasm;
+
+  pid -> safety;
+  mpc -> safety;
+  wasm -> safety;
+
+  safety -> actuator;
+
+  config -> ctrlreg;
+  config -> modelreg;
+  config -> package;
+  config -> profiles;
+
+  ctrlreg -> ctrl_select;
+  modelreg -> binding;
+  binding -> mpc;
+
+  package -> wamr_mgmt;
+  wamr_mgmt -> wasm;
+
+  profiles -> event;
+  profiles -> telemetry;
+  profiles -> prediction;
+
+  context -> telemetry;
+  context -> prediction;
+  neighbor -> context;
+
+  event -> config [
+    label="status replies",
+    style=dashed
+  ];
+}

@@ -1,0 +1,63 @@
+/ {
+    aliases {
+        sw0 = &encoder1;
+        sw1 = &encoder2;
+
+        motor-a-1a = &motor_a_1a;
+        motor-a-1b = &motor_a_1b;
+        motor-b-1a = &motor_b_1a;
+        motor-b-2a = &motor_b_2a;
+    };
+
+    gpio_keys {
+        compatible = "gpio-keys";
+
+        encoder1: encoder_1 {
+            gpios = <&gpiof 15 GPIO_ACTIVE_HIGH>;  /* D2 */
+            label = "Encoder 1 Pulse";
+        };
+
+        encoder2: encoder_2 {
+            gpios = <&gpioe 13 GPIO_ACTIVE_HIGH>;  /* D3 */
+            label = "Encoder 2 Pulse";
+        };
+    };
+
+    motor_outputs {
+        compatible = "gpio-leds";
+
+        motor_a_1a: motor_a_1a {
+            gpios = <&gpiod 15 GPIO_ACTIVE_HIGH>;  /* D9 */
+            label = "Motor A 1A";
+        };
+
+        motor_a_1b: motor_a_1b {
+            gpios = <&gpiof 12 GPIO_ACTIVE_HIGH>;  /* D8 */
+            label = "Motor A 1B";
+        };
+
+        motor_b_1a: motor_b_1a {
+            gpios = <&gpiod 14 GPIO_ACTIVE_HIGH>;  /* D10 */
+            label = "Motor B 1A";
+        };
+
+        motor_b_2a: motor_b_2a {
+            gpios = <&gpioe 9 GPIO_ACTIVE_HIGH>;   /* D11 */
+            label = "Motor B 2A";
+        };
+    };
+};
+
+
+&flash0 {
+    partitions {
+        compatible = "fixed-partitions";
+        #address-cells = <1>;
+        #size-cells = <1>;
+
+        storage_partition: partition@80000 {
+            label = "storage";
+            reg = <0x00080000 0x00080000>;
+        };
+    };
+};

@@ -1,0 +1,124 @@
+digraph Two_Node_Prediction_Exchange {
+  graph [
+    rankdir=LR,
+    fontsize=18,
+    labelloc="t",
+    label="Fig. 6 — Two-node Prediction Exchange under DMPC Profile",
+    splines=polyline,
+    nodesep=0.6,
+    ranksep=0.85
+  ];
+
+  node [
+    shape=rect,
+    style="rounded,filled",
+    fontname="Helvetica",
+    fontsize=11,
+    margin=0.12
+  ];
+
+  edge [
+    fontname="Helvetica",
+    fontsize=10,
+    arrowsize=0.8
+  ];
+
+  subgraph cluster_mcu41 {
+    label="MCU41 SDIO Node";
+    style="rounded,filled";
+    color="#B7D7B7";
+    fillcolor="#F1F8F1";
+    fontname="Helvetica";
+    fontsize=13;
+
+    m41_profile [
+      label="DMPC Profile\ntelemetry=ON\nevent=ON\nprediction=ON\nDMPC=1",
+      fillcolor="#E6F4EA"
+    ];
+
+    m41_ctx [
+      label="Runtime Context\nlocal target=70\nneighbor target=60",
+      fillcolor="#FFF7E6"
+    ];
+
+    m41_mpc [
+      label="Native MPC\nCTRL=1\nuses neighbor context",
+      fillcolor="#FFF7E6"
+    ];
+
+    m41_pred [
+      label="/sdio/mcu41/prediction\npublished stream",
+      fillcolor="#E8F0FE"
+    ];
+  }
+
+  subgraph cluster_mcu42 {
+    label="MCU42 SDIO Node";
+    style="rounded,filled";
+    color="#B7D7B7";
+    fillcolor="#F1F8F1";
+    fontname="Helvetica";
+    fontsize=13;
+
+    m42_profile [
+      label="DMPC Profile\ntelemetry=ON\nevent=ON\nprediction=ON\nDMPC=1",
+      fillcolor="#E6F4EA"
+    ];
+
+    m42_ctx [
+      label="Runtime Context\nlocal target=60\nneighbor target=70",
+      fillcolor="#FFF7E6"
+    ];
+
+    m42_mpc [
+      label="Native MPC\nCTRL=1\nuses neighbor context",
+      fillcolor="#FFF7E6"
+    ];
+
+    m42_pred [
+      label="/sdio/mcu42/prediction\npublished stream",
+      fillcolor="#E8F0FE"
+    ];
+  }
+
+  host [
+    label="ROS 2 Host / Logger\nobserves topics, events,\ntelemetry, prediction streams",
+    fillcolor="#E8F0FE"
+  ];
+
+  safe [
+    label="Final safe state on both nodes\nCOMMAND_SAFE\nCONTROL=0\nDUTY=0",
+    fillcolor="#FCE8E6"
+  ];
+
+  m41_profile -> m41_ctx;
+  m41_ctx -> m41_mpc;
+  m41_ctx -> m41_pred;
+
+  m42_profile -> m42_ctx;
+  m42_ctx -> m42_mpc;
+  m42_ctx -> m42_pred;
+
+  m41_pred -> m42_ctx [
+    label="MCU41 prediction\nN_TARGET=70 at MCU42"
+  ];
+
+  m42_pred -> m41_ctx [
+    label="MCU42 prediction\nN_TARGET=60 at MCU41"
+  ];
+
+  m41_pred -> host [label="7286 samples"];
+  m42_pred -> host [label="7380 samples"];
+
+  m41_mpc -> safe [label="SET_CONTROL OFF"];
+  m42_mpc -> safe [label="SET_CONTROL OFF"];
+
+  boundary [
+    label="Boundary:\nvalidated prediction exchange and neighbor-state integration;\nnot optimized distributed MPC performance",
+    shape=note,
+    fillcolor="#F1F3F4"
+  ];
+
+  boundary -> m41_mpc [style=dashed];
+  boundary -> m42_mpc [style=dashed];
+}

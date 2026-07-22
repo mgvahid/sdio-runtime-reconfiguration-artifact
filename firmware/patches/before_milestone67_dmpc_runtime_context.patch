@@ -1,0 +1,48 @@
+diff --git a/apps/sdio_motor_telemetry/CMakeLists.txt b/apps/sdio_motor_telemetry/CMakeLists.txt
+index 22d78be..04b34a9 100644
+--- a/apps/sdio_motor_telemetry/CMakeLists.txt
++++ b/apps/sdio_motor_telemetry/CMakeLists.txt
+@@ -12,6 +12,8 @@ project(microrosapp C CXX)
+ 
+ if(DEFINED SDIO_NODE_VARIANT_FILE)
+     include(${SDIO_NODE_VARIANT_FILE})
++elseif(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/build_variants/local_node_variant.cmake")
++    include("${CMAKE_CURRENT_SOURCE_DIR}/build_variants/local_node_variant.cmake")
+ endif()
+ 
+ set(microros_src_dir   ${MICRO_ROS_FIRMWARE_DIR}/zephyr_apps/microros_extensions)
+@@ -84,7 +86,7 @@ set(WAMR_BUILD_AOT 0)
+ set(WAMR_BUILD_LIBC_BUILTIN 1)
+ set(WAMR_BUILD_LIBC_WASI 0)
+ set(WAMR_BUILD_GLOBAL_HEAP_POOL 1)
+-set(WAMR_BUILD_GLOBAL_HEAP_SIZE 160000)
++set(WAMR_BUILD_GLOBAL_HEAP_SIZE 65536)
+ 
+ set(WAMR_ROOT_DIR /root/wamr_zephyr_test/wamr)
+ 
+diff --git a/apps/sdio_motor_telemetry/src/app/app_init.c b/apps/sdio_motor_telemetry/src/app/app_init.c
+index c9fb3db..3802886 100644
+--- a/apps/sdio_motor_telemetry/src/app/app_init.c
++++ b/apps/sdio_motor_telemetry/src/app/app_init.c
+@@ -144,7 +144,7 @@ int sdio_app_ros_init(
+     neighbor_prediction_msg->data.size = 0;
+     neighbor_prediction_msg->data.capacity = neighbor_prediction_buffer_capacity;
+ 
+-    APP_RCCHECK(rclc_subscription_init_default(
++    APP_RCCHECK(rclc_subscription_init_best_effort(
+         neighbor_prediction_subscriber,
+         &app_node,
+         ROSIDL_GET_MSG_TYPE_SUPPORT(std_msgs, msg, String),
+diff --git a/apps/sdio_motor_telemetry/src/wasm/wasm_runtime.c b/apps/sdio_motor_telemetry/src/wasm/wasm_runtime.c
+index 65cf8bf..a3c115d 100644
+--- a/apps/sdio_motor_telemetry/src/wasm/wasm_runtime.c
++++ b/apps/sdio_motor_telemetry/src/wasm/wasm_runtime.c
+@@ -10,7 +10,7 @@
+ #include <sdio/event_publisher.h>
+ 
+ #define WAMR_STACK_SIZE 8192
+-#define WAMR_HEAP_SIZE  160000
++#define WAMR_HEAP_SIZE  65536
+ 
+ static bool wamr_initialized = false;
+ 

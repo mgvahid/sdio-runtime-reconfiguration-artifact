@@ -1,0 +1,100 @@
+digraph Runtime_Model_MPC_Binding {
+  graph [
+    rankdir=LR,
+    fontsize=18,
+    labelloc="t",
+    label="Fig. 4 — Runtime Model Registration and MPC Binding Workflow",
+    splines=polyline,
+    nodesep=0.55,
+    ranksep=0.75
+  ];
+
+  node [
+    shape=rect,
+    style="rounded,filled",
+    fontname="Helvetica",
+    fontsize=11,
+    margin=0.12
+  ];
+
+  edge [
+    fontname="Helvetica",
+    fontsize=10,
+    arrowsize=0.8
+  ];
+
+  host [
+    label="Host / ROS 2\nmodel command sequence",
+    fillcolor="#E8F0FE"
+  ];
+
+  register [
+    label="REGISTER_MODEL\nname, a, b, alpha",
+    fillcolor="#FFF7E6"
+  ];
+
+  model_registry [
+    label="Runtime Model Registry\nstores first-order model\nv(k+1)=a v(k)+b u(k)",
+    fillcolor="#E6F4EA"
+  ];
+
+  activate [
+    label="ACTIVATE_MODEL\nselect active model",
+    fillcolor="#FFF7E6"
+  ];
+
+  active_model [
+    label="Active Model\ncoefficients applied\nfilter alpha applied",
+    fillcolor="#E6F4EA"
+  ];
+
+  bind [
+    label="BIND_CONTROLLER_MODEL\nMPC → model",
+    fillcolor="#FFF7E6"
+  ];
+
+  mpc_binding [
+    label="MPC Binding Layer\nactive MPC model reference",
+    fillcolor="#E6F4EA"
+  ];
+
+  select_mpc [
+    label="SET_CONTROLLER MPC\nnative MPC selected",
+    fillcolor="#FFF7E6"
+  ];
+
+  mpc [
+    label="Native MPC Controller\nuses bound model",
+    fillcolor="#E6F4EA"
+  ];
+
+  control_on [
+    label="SET_CONTROL ON\nclosed-loop operation\nCTRL=1",
+    fillcolor="#FCE8E6"
+  ];
+
+  stop [
+    label="SET_CONTROL OFF\nsafe stop\nDUTY=0",
+    fillcolor="#FCE8E6"
+  ];
+
+  host -> register [label="runtime command"];
+  register -> model_registry [label="add/replace entry"];
+  model_registry -> activate [label="model available"];
+  activate -> active_model [label="selected"];
+  active_model -> bind [label="bind request"];
+  bind -> mpc_binding [label="MPC-oriented binding"];
+  mpc_binding -> select_mpc [label="ready"];
+  select_mpc -> mpc [label="controller mode"];
+  mpc -> control_on [label="duty command"];
+  control_on -> stop [label="shutdown / rollback"];
+
+  boundary [
+    label="Boundary:\nruntime model interface validated for\nfirst-order linear speed models;\nbinding validated for native MPC path",
+    shape=note,
+    fillcolor="#F1F3F4"
+  ];
+
+  boundary -> model_registry [style=dashed, label="model boundary"];
+  boundary -> mpc_binding [style=dashed, label="binding boundary"];
+}

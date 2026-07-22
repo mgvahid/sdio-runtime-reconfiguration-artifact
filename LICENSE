@@ -1,0 +1,65 @@
+SD-I/O ARTIFACT LICENSING
+
+This artifact uses two licenses according to content type.
+
+1. CODE AND SOFTWARE — BSD 3-Clause License
+
+The BSD 3-Clause License applies to source code, scripts, build configuration,
+patches, firmware/controller binaries, and other executable software artifacts
+in this repository, including software located under firmware/, controllers/,
+host_scripts/, and experiment script directories.
+
+Copyright (c) 2026, SD-I/O artifact authors
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+SPDX-License-Identifier: BSD-3-Clause
+
+2. LOGS, METADATA, AND MANUSCRIPT-SUPPORT DATA — CC BY 4.0
+
+Experiment logs, command traces, result summaries, CSV data, metadata,
+documentation, manuscript-support text, tables, and figures are licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026, SD-I/O artifact authors
+
+License deed and legal code:
+https://creativecommons.org/licenses/by/4.0/
+
+When reusing these materials, provide appropriate credit, identify this
+artifact and its authors, link to the license, and indicate whether changes
+were made. The preferred attribution is the citation in CITATION.cff, once all
+author and DOI placeholders have been resolved.
+
+SPDX-License-Identifier: CC-BY-4.0
+
+3. THIRD-PARTY MATERIAL
+
+These licenses apply only to rights held by the SD-I/O artifact authors. Any
+third-party software incorporated in or referenced by the recovered firmware
+build remains subject to its original upstream license. This notice does not
+replace or supersede third-party license terms.

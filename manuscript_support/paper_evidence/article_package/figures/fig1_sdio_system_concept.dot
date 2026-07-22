@@ -1,0 +1,156 @@
+digraph SDIO_System_Concept {
+  graph [
+    rankdir=LR,
+    fontsize=18,
+    labelloc="t",
+    label="Fig. 1 — SDIO System Concept",
+    splines=polyline,
+    nodesep=0.6,
+    ranksep=0.8
+  ];
+
+  node [
+    shape=rect,
+    style="rounded,filled",
+    fontname="Helvetica",
+    fontsize=11,
+    margin=0.12
+  ];
+
+  edge [
+    fontname="Helvetica",
+    fontsize=10,
+    arrowsize=0.8
+  ];
+
+  host [
+    label="Host PC\nROS 2 runtime tools\nPolicy manager\nExperiment scripts",
+    fillcolor="#E8F0FE"
+  ];
+
+  agent [
+    label="micro-ROS Agent\nserial / XRCE-DDS bridge",
+    fillcolor="#E8F0FE"
+  ];
+
+  plant [
+    label="Motor + Encoder Plant\nPWM actuation\nspeed feedback",
+    fillcolor="#FCE8E6"
+  ];
+
+  subgraph cluster_node41 {
+    label="STM32 Nucleo SDIO Node (MCU41)";
+    style="rounded,filled";
+    color="#B7D7B7";
+    fillcolor="#F1F8F1";
+    fontname="Helvetica";
+    fontsize=13;
+
+    zephyr [
+      label="Zephyr RTOS\nthreads + timers + queues",
+      fillcolor="#E6F4EA"
+    ];
+
+    runtime [
+      label="SDIO Runtime Layer\nsafe state + runtime context",
+      fillcolor="#E6F4EA"
+    ];
+
+    ctrlreg [
+      label="Controller Registry\nPID | MPC | UPLOADED_PID",
+      fillcolor="#FFF7E6"
+    ];
+
+    modelreg [
+      label="Runtime Model Registry\nfirst-order models\nv(k+1)=a v(k)+b u(k)",
+      fillcolor="#FFF7E6"
+    ];
+
+    profiles [
+      label="Communication Profiles\nCOMMAND_SAFE | NORMAL | DMPC",
+      fillcolor="#FFF7E6"
+    ];
+
+    wamr [
+      label="WAMR Runtime\nuploaded WASM controller\nABI: speed,target,prev_duty → duty",
+      fillcolor="#FFF7E6"
+    ];
+
+    safety [
+      label="Safety Gate\nCONTROL=0 ⇒ DUTY=0",
+      fillcolor="#FCE8E6"
+    ];
+  }
+
+  subgraph cluster_node42 {
+    label="Optional second SDIO node (MCU42)";
+    style="rounded,filled,dashed";
+    color="#B0B0B0";
+    fillcolor="#F8F9FA";
+    fontname="Helvetica";
+    fontsize=13;
+
+    node42 [
+      label="Runtime context\nprediction publisher/subscriber\nnative MPC",
+      fillcolor="#F1F3F4"
+    ];
+  }
+
+  host -> agent [
+    label="runtime commands\ncontroller/model/profile/policy"
+  ];
+
+  agent -> runtime [
+    label="/sdio/mcu41/config_cmd"
+  ];
+
+  runtime -> agent [
+    label="events / telemetry / prediction"
+  ];
+
+  runtime -> zephyr [
+    label="scheduled services"
+  ];
+
+  runtime -> ctrlreg [
+    label="select controller"
+  ];
+
+  runtime -> modelreg [
+    label="register / activate model"
+  ];
+
+  runtime -> profiles [
+    label="apply profile"
+  ];
+
+  ctrlreg -> wamr [
+    label="UPLOADED_PID"
+  ];
+
+  ctrlreg -> safety [
+    label="duty command"
+  ];
+
+  modelreg -> ctrlreg [
+    label="MPC model binding"
+  ];
+
+  safety -> plant [
+    label="PWM duty"
+  ];
+
+  plant -> runtime [
+    label="encoder speed"
+  ];
+
+  runtime -> node42 [
+    label="/sdio/mcu41/prediction",
+    style=dashed
+  ];
+
+  node42 -> runtime [
+    label="/sdio/mcu42/prediction",
+    style=dashed
+  ];
+}

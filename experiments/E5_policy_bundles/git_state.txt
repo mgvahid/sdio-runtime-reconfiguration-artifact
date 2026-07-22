@@ -1,0 +1,67 @@
+Date: 2026-07-10T13:12:41+00:00
+PWD: /root/microros_official/firmware/zephyr_apps/apps/sdio_motor_telemetry
+
+Git commit:
+6ab00902567fe35e05fff0efe0fb61780ce3be9f
+
+Git status:
+ M experiments/20260708_192311_m74_end_to_end_demo/mcu41_event.log
+ M experiments/20260708_192311_m74_end_to_end_demo/mcu42_event.log
+?? CODEX_CONTEXT_SDIO.md
+?? CODEX_SDIO_ARCHITECTURE_AUDIT.md
+?? before_codex_debug.patch
+?? before_milestone67_dmpc_runtime_context.patch
+?? before_milestone72_persistence.patch
+?? before_milestone72_persistence_apply.patch
+?? experiments/20260702_102105_f1_test/
+?? experiments/20260702_142041_f5_test/
+?? experiments/20260702_142736_f7_test/
+?? experiments/20260702_143209_f7_test/
+?? experiments/20260702_150301_g2_test/
+?? experiments/20260702_150443_g2_test/
+?? experiments/20260702_151127_g4_test/
+?? experiments/20260702_152543_h2_pid_identification/
+?? experiments/20260703_061542_h25_identification_test/
+?? experiments/20260703_072756_h46_qos_test/
+?? experiments/20260703_072955_h46_qos_test/
+?? experiments/20260703_073547_h46_qos_test/
+?? experiments/20260703_073959_h46_qos_test/
+?? experiments/20260703_075558_h6_standard_identification/
+?? experiments/20260703_095633_h65_pipeline_diag/
+?? experiments/20260703_095949_h65_pipeline_diag/
+?? experiments/20260703_111836_h65_pipeline_diag_short/
+?? experiments/20260703_112527_h65_pipeline_diag_short2/
+?? experiments/20260703_114123_h65_pipeline_diag_fixed/
+?? experiments/20260703_131117_h653_best_effort_telemetry/
+?? experiments/20260704_095658_h7_improved_identification/
+?? experiments/20260704_161558_final_identification_h8/
+?? experiments/20260704_171823_h9_open_loop_identification/
+?? experiments/20260704_172458_h9_open_loop_identification_retry/
+?? experiments/20260704_172642_h9_open_loop_identification_clean/
+?? experiments/20260704_173959_h9_open_loop_identification_auto/
+?? experiments/20260704_174701_h10_open_loop_final_identification/
+?? experiments/20260704_200012_h11_runtime_model_validation/
+?? experiments/20260704_203526_h12_mpc_closed_loop_validation/
+?? experiments/20260708_102150_h13_two_node_dmpc_validation/
+?? experiments/article_E1_safe_baseline/
+?? experiments/article_E2_controller_upgrade/
+?? experiments/article_E3_controller_portfolio/
+?? experiments/article_E4_model_update_binding/
+?? experiments/article_E5_policy_bundles/
+?? logs/benchmarks/e1_20260630_144201.log
+?? paper_evidence/
+?? tools/experiments/__pycache__/
+?? tools/experiments/experiments/
+
+E5 policy scenarios:
+- safe_baseline
+- mpc_model_A
+- uploaded_smooth
+- uploaded_deadband
+- uploaded_stiction
+
+E5 controller artifacts:
+total 12K
+-rwxr-xr-x 1 root root 198 Jul 10 13:11 deadband.wasm
+-rwxr-xr-x 1 root root 139 Jul 10 13:11 smooth_duty.wasm
+-rwxr-xr-x 1 root root 223 Jul 10 13:11 stiction_aware.wasm

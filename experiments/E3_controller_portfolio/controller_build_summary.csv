@@ -1,0 +1,7 @@
+controller,wasm_path,size_bytes,checksum,export_found,memory_info
+deadband,experiments/article_E3_controller_portfolio/controllers/wasm/deadband.wasm,198,9646,yes,Memory[1]: - memory[0] pages: initial=1 max=1 
+gain_scheduled,experiments/article_E3_controller_portfolio/controllers/wasm/gain_scheduled.wasm,189,8266,yes,Memory[1]: - memory[0] pages: initial=1 max=1 
+lookup_table,experiments/article_E3_controller_portfolio/controllers/wasm/lookup_table.wasm,200,9675,yes,Memory[1]: - memory[0] pages: initial=1 max=1 
+rule_based,experiments/article_E3_controller_portfolio/controllers/wasm/rule_based.wasm,206,9224,yes,Memory[1]: - memory[0] pages: initial=1 max=1 
+smooth_duty,experiments/article_E3_controller_portfolio/controllers/wasm/smooth_duty.wasm,139,6796,yes,Memory[1]: - memory[0] pages: initial=1 max=1 
+stiction_aware,experiments/article_E3_controller_portfolio/controllers/wasm/stiction_aware.wasm,223,9517,yes,Memory[1]: - memory[0] pages: initial=1 max=1 

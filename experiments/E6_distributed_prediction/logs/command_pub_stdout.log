@@ -1,0 +1,333 @@
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE COMMAND_SAFE')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE COMMAND_SAFE')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE DMPC')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE DMPC')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER MPC')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER MPC')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='REGISTER_MODEL E6_M41 0.895 0.093 0.200')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='ACTIVATE_MODEL E6_M41')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='BIND_CONTROLLER_MODEL MPC E6_M41')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='REGISTER_MODEL E6_M42 0.895 0.093 0.200')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='ACTIVATE_MODEL E6_M42')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='BIND_CONTROLLER_MODEL MPC E6_M42')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MODEL_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MODEL_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_BINDING')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_BINDING')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 70')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 60')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+Waiting for at least 1 matching subscription(s)...
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+Waiting for at least 1 matching subscription(s)...
+Waiting for at least 1 matching subscription(s)...
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_MPC_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE COMMAND_SAFE')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE COMMAND_SAFE')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+

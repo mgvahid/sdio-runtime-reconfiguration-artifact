@@ -1,0 +1,35 @@
+{
+  "title": "SD-I/O: Actuation-Gated Runtime Reconfiguration for Embedded Control Nodes — Artifact",
+  "upload_type": "software",
+  "description": "Submission artifact for the manuscript SD-I/O: Actuation-Gated Runtime Reconfiguration for Embedded Control Nodes. The artifact contains retained E1--E7 experiment logs, available failed or partial runs, E3 controller sources and WebAssembly artifacts, host-side scripts, firmware source snapshot, recovered build/configuration evidence marked as not scenario-bound, metadata, checksums, and known evidence-boundary notes.",
+  "creators": [
+    {
+      "name": "Ghavidel Vahid, Mohammad"
+    },
+    {
+      "name": "D’Agati, Luca"
+    },
+    {
+      "name": "Longo, Francesco"
+    },
+    {
+      "name": "Di Bella, Guido"
+    },
+    {
+      "name": "Merlino, Giovanni"
+    }
+  ],
+  "access_right": "open",
+  "license": "other-open",
+  "version": "v1.0-submission",
+  "keywords": [
+    "embedded systems",
+    "runtime reconfiguration",
+    "micro-ROS",
+    "Zephyr RTOS",
+    "WebAssembly",
+    "STM32",
+    "software-defined input/output"
+  ],
+  "notes": "Dual-license artifact: BSD-3-Clause for software/code and CC BY 4.0 for logs, metadata, and manuscript-support data. Recovered ELF/BIN/HEX files are current-build artifacts and are not scenario-bound E1--E7 firmware images."
+}

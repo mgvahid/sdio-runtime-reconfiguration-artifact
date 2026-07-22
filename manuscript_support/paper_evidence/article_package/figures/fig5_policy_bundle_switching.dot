@@ -1,0 +1,108 @@
+digraph Policy_Bundle_Switching {
+  graph [
+    rankdir=LR,
+    fontsize=18,
+    labelloc="t",
+    label="Fig. 5 — Policy Bundle Switching",
+    splines=polyline,
+    nodesep=0.55,
+    ranksep=0.75
+  ];
+
+  node [
+    shape=rect,
+    style="rounded,filled",
+    fontname="Helvetica",
+    fontsize=11,
+    margin=0.12
+  ];
+
+  edge [
+    fontname="Helvetica",
+    fontsize=10,
+    arrowsize=0.8
+  ];
+
+  policy [
+    label="Host-side Policy Manager\nscenario selection\nruntime command sequence",
+    fillcolor="#E8F0FE"
+  ];
+
+  subgraph cluster_bundles {
+    label="Validated E5 Policy Bundles";
+    style="rounded,filled";
+    color="#B7D7B7";
+    fillcolor="#F1F8F1";
+    fontname="Helvetica";
+    fontsize=13;
+
+    safe [
+      label="safe_baseline\ncontroller=PID\nprofile=COMMAND_SAFE\ncontrol=OFF",
+      fillcolor="#E6F4EA"
+    ];
+
+    mpc [
+      label="mpc_model_A\ncontroller=MPC\nmodel=E5_MODEL_A\nprofile=NORMAL\ntarget=70",
+      fillcolor="#FFF7E6"
+    ];
+
+    smooth [
+      label="uploaded_smooth\ncontroller=UPLOADED_PID\npackage=smooth_duty\nprofile=NORMAL\ntarget=70",
+      fillcolor="#FFF7E6"
+    ];
+
+    deadband [
+      label="uploaded_deadband\ncontroller=UPLOADED_PID\npackage=deadband\nprofile=NORMAL\ntarget=70",
+      fillcolor="#FFF7E6"
+    ];
+
+    stiction [
+      label="uploaded_stiction\ncontroller=UPLOADED_PID\npackage=stiction_aware\nprofile=NORMAL\ntarget=70",
+      fillcolor="#FFF7E6"
+    ];
+  }
+
+  runtime [
+    label="SDIO Runtime Layer\ncontroller registry\nmodel registry\ncommunication profile\nsafety gate",
+    fillcolor="#E6F4EA"
+  ];
+
+  run [
+    label="Scenario execution\nCONTROL=1 when required\nruntime inspection",
+    fillcolor="#FCE8E6"
+  ];
+
+  stop [
+    label="Safe rollback after each scenario\nSET_CONTROL OFF\nDUTY=0",
+    fillcolor="#FCE8E6"
+  ];
+
+  final [
+    label="Final state\nCOMMAND_SAFE\nCONTROL=0\nDUTY=0",
+    fillcolor="#E6F4EA"
+  ];
+
+  policy -> safe;
+  policy -> mpc;
+  policy -> smooth;
+  policy -> deadband;
+  policy -> stiction;
+
+  safe -> runtime;
+  mpc -> runtime;
+  smooth -> runtime;
+  deadband -> runtime;
+  stiction -> runtime;
+
+  runtime -> run;
+  run -> stop;
+  stop -> final;
+
+  boundary [
+    label="Boundary:\npolicy manager applies declared scenarios;\nnot autonomous decision-making",
+    shape=note,
+    fillcolor="#F1F3F4"
+  ];
+
+  boundary -> policy [style=dashed, label="policy boundary"];
+}

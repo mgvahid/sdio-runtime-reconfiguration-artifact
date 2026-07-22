@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it using the metadata below."
+title: "SD-I/O: Actuation-Gated Runtime Reconfiguration for Embedded Control Nodes — Artifact"
+version: "v1.0-submission"
+date-released: "2026-07-22"
+url: "https://github.com/mgvahid/sdio-runtime-reconfiguration-artifact"
+authors:
+  - given-names: "Mohammad"
+    family-names: "Ghavidel Vahid"
+  - given-names: "Luca"
+    family-names: "D’Agati"
+  - given-names: "Francesco"
+    family-names: "Longo"
+  - given-names: "Guido"
+    family-names: "Di Bella"
+  - given-names: "Giovanni"
+    family-names: "Merlino"
+keywords:
+  - embedded systems
+  - runtime reconfiguration
+  - micro-ROS
+  - Zephyr RTOS
+  - WebAssembly
+  - STM32
+license: "BSD-3-Clause AND CC-BY-4.0"

@@ -1,0 +1,83 @@
+#!/usr/bin/env bash
+set -eo pipefail
+
+# ROS setup files may reference unset variables, so do not source them under "set -u".
+set +u
+source /opt/ros/humble/setup.bash
+source /root/microros_official/install/setup.bash 2>/dev/null || true
+set -u
+
+EXP_DIR="experiments/article_E3_controller_portfolio"
+
+mkdir -p "$EXP_DIR/logs"
+
+rm -f "$EXP_DIR"/logs/*.log \
+      "$EXP_DIR"/topics_before.txt \
+      "$EXP_DIR"/topics_after.txt \
+      "$EXP_DIR"/git_state.txt \
+      "$EXP_DIR"/result_summary.md
+
+EVENT_PID=""
+TELEM_PID=""
+
+cleanup() {
+  echo
+  echo "=== Cleanup: forcing safe stop ==="
+
+  set +e
+  ros2 topic pub /sdio/mcu41/config_cmd std_msgs/msg/String "{data: 'SET_CONTROL OFF'}" --times 3 >/dev/null 2>&1
+  sleep 1
+  ros2 topic pub /sdio/mcu41/config_cmd std_msgs/msg/String "{data: 'APPLY_COMM_PROFILE COMMAND_SAFE'}" --times 1 >/dev/null 2>&1
+  sleep 1
+
+  if [ -n "${EVENT_PID:-}" ]; then
+    kill "$EVENT_PID" 2>/dev/null || true
+  fi
+
+  if [ -n "${TELEM_PID:-}" ]; then
+    kill "$TELEM_PID" 2>/dev/null || true
+  fi
+
+  sleep 1
+}
+trap cleanup EXIT
+
+{
+  echo "Date: $(date --iso-8601=seconds)"
+  echo "PWD: $(pwd)"
+  echo
+  echo "Git commit:"
+  git rev-parse HEAD || true
+  echo
+  echo "Git status:"
+  git status --short || true
+  echo
+  echo "Controller build summary:"
+  cat "$EXP_DIR/controller_build_summary.csv" || true
+} | tee "$EXP_DIR/git_state.txt"
+
+ros2 topic list -t | tee "$EXP_DIR/topics_before.txt"
+
+stdbuf -oL ros2 topic echo /sdio/mcu41/event \
+  --qos-reliability best_effort \
+  --field data > "$EXP_DIR/logs/mcu41_event.log" 2>&1 &
+EVENT_PID=$!
+
+stdbuf -oL ros2 topic echo /sdio/mcu41/telemetry \
+  --qos-reliability best_effort \
+  --field data > "$EXP_DIR/logs/mcu41_telemetry.log" 2>&1 &
+TELEM_PID=$!
+
+echo "Loggers started:"
+echo "EVENT_PID=$EVENT_PID"
+echo "TELEM_PID=$TELEM_PID"
+
+sleep 4
+
+./"$EXP_DIR/run_e3_controller_portfolio.sh"
+
+sleep 4
+
+ros2 topic list -t | tee "$EXP_DIR/topics_after.txt"
+
+echo "=== E3 run finished ==="

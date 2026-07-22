@@ -1,0 +1,851 @@
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: APPLY_COMM_PROFILE COMMAND_SAFE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE COMMAND_SAFE')
+
+
+--- CMD: SET_CONTROLLER PID ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER PID')
+
+
+--- CMD: RESET_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='RESET_PERF_STATS')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: APPLY_COMM_PROFILE NORMAL ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE NORMAL')
+
+
+--- CMD: SET_CONTROLLER MPC ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER MPC')
+
+
+--- CMD: REGISTER_MODEL E7_MODEL 0.895 0.093 0.200 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='REGISTER_MODEL E7_MODEL 0.895 0.093 0.200')
+
+
+--- CMD: ACTIVATE_MODEL E7_MODEL ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='ACTIVATE_MODEL E7_MODEL')
+
+
+--- CMD: BIND_CONTROLLER_MODEL MPC E7_MODEL ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='BIND_CONTROLLER_MODEL MPC E7_MODEL')
+
+
+--- CMD: RESET_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='RESET_PERF_STATS')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: APPLY_COMM_PROFILE NORMAL ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE NORMAL')
+
+
+--- CMD: SET_CONTROLLER MPC ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER MPC')
+
+
+--- CMD: SET_TARGET 70 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 70')
+
+
+--- CMD: RESET_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='RESET_PERF_STATS')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+
+
+--- CMD: SET_CONTROL ON ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: APPLY_COMM_PROFILE NORMAL ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE NORMAL')
+
+
+--- CMD: SET_CONTROLLER PID ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER PID')
+
+
+--- CMD: UNLOAD_UPLOADED_PID_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='UNLOAD_UPLOADED_PID_RUNTIME')
+
+
+--- CMD: BEGIN_PACKAGE E7_SMOOTH 139 6796 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='BEGIN_PACKAGE E7_SMOOTH 139 6796')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 0 0061736d0100000001080160037f7f7f017f030201000504010101010607017f0141800c0b071e02066d656d6f727902 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 0 0061736d0100000001080160037f7f7f017f030201000504010101010607017f0141800c0b071e02066d656d6f727902')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 48 0011636f6e74726f6c6c65725f75706461746500000a440142000240200141014e0d0041000f0b200241056a2002417b ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 48 0011636f6e74726f6c6c65725f75706461746500000a440142000240200141014e0d0041000f0b200241056a2002417b')
+
+
+--- CMD: PACKAGE_HEX_CHUNK 96 6a2002200120006b22014178481b200141084a1b2202412d2002412d4a1b220241e400200241e400491b0b ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='PACKAGE_HEX_CHUNK 96 6a2002200120006b22014178481b200141084a1b2202412d2002412d4a1b220241e400200241e400491b0b')
+
+
+--- CMD: END_PACKAGE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='END_PACKAGE')
+
+
+--- CMD: SHOW_PACKAGE_UPLOAD ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PACKAGE_UPLOAD')
+
+
+--- CMD: SHOW_UPLOADED_PACKAGE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_UPLOADED_PACKAGE')
+
+
+--- CMD: LOAD_UPLOADED_PID_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='LOAD_UPLOADED_PID_RUNTIME')
+
+
+--- CMD: CHECK_UPLOADED_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='CHECK_UPLOADED_RUNTIME')
+
+
+--- CMD: SET_CONTROLLER UPLOADED_PID ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER UPLOADED_PID')
+
+
+--- CMD: SET_TARGET 70 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 70')
+
+
+--- CMD: RESET_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='RESET_PERF_STATS')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+Waiting for at least 1 matching subscription(s)...
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+
+
+--- CMD: SET_CONTROL ON ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: SET_CONTROLLER MPC ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER MPC')
+
+
+--- CMD: APPLY_COMM_PROFILE DMPC ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE DMPC')
+
+
+--- CMD: SET_TARGET 70 ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 70')
+
+
+--- CMD: RESET_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='RESET_PERF_STATS')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+
+
+--- CMD: SET_CONTROL ON ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+
+
+--- CMD: SET_CONTROL OFF ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+
+--- CMD: APPLY_COMM_PROFILE COMMAND_SAFE ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE COMMAND_SAFE')
+
+
+--- CMD: SHOW_COMM_STATUS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+
+--- CMD: SHOW_RUNTIME ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME')
+
+
+--- CMD: SHOW_RUNTIME_MIN ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+
+--- CMD: SHOW_STATE_DEBUG ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+
+--- CMD: SHOW_PERF_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PERF_STATS')
+
+
+--- CMD: SHOW_RECONFIG_STATS ---
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RECONFIG_STATS')
+

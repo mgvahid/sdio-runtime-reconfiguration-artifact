@@ -1,0 +1,16 @@
+{
+    "board": "nucleo_f746zg",
+    "memory": {
+        "flash_bytes": 1048576,
+        "sram_bytes": 262144
+    },
+    "cpu": {
+        "name": "STM32F746ZG",
+        "core": "Cortex-M7",
+        "frequency_hz": 216000000
+    },
+    "resource_thresholds": {
+        "warning_ram_free_bytes": 16384,
+        "critical_ram_free_bytes": 8192
+    }
+}

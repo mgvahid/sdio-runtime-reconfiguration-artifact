@@ -1,0 +1,99 @@
+digraph Uploaded_Controller_Workflow {
+  graph [
+    rankdir=LR,
+    fontsize=18,
+    labelloc="t",
+    label="Fig. 3 — Runtime Uploaded Controller Workflow",
+    splines=polyline,
+    nodesep=0.55,
+    ranksep=0.75
+  ];
+
+  node [
+    shape=rect,
+    style="rounded,filled",
+    fontname="Helvetica",
+    fontsize=11,
+    margin=0.12
+  ];
+
+  edge [
+    fontname="Helvetica",
+    fontsize=10,
+    arrowsize=0.8
+  ];
+
+  host [
+    label="Host / ROS 2\ncontroller artifact\n*.wasm",
+    fillcolor="#E8F0FE"
+  ];
+
+  begin [
+    label="BEGIN_PACKAGE\nname, size, checksum",
+    fillcolor="#FFF7E6"
+  ];
+
+  chunks [
+    label="PACKAGE_HEX_CHUNK\nfragmented WASM bytes",
+    fillcolor="#FFF7E6"
+  ];
+
+  endpkg [
+    label="END_PACKAGE\nreceived size check",
+    fillcolor="#FFF7E6"
+  ];
+
+  validate [
+    label="Package validation\nchecksum + availability",
+    fillcolor="#E6F4EA"
+  ];
+
+  buffer [
+    label="RAM package buffer\nvalidated uploaded package",
+    fillcolor="#E6F4EA"
+  ];
+
+  wamr [
+    label="WAMR load\ninstantiate module\nfind controller_update",
+    fillcolor="#E6F4EA"
+  ];
+
+  runtime_valid [
+    label="Uploaded runtime valid\nREADY=1 VALID=1",
+    fillcolor="#E6F4EA"
+  ];
+
+  switch_ctrl [
+    label="SET_CONTROLLER UPLOADED_PID\ncontroller switch",
+    fillcolor="#FFF7E6"
+  ];
+
+  run [
+    label="SET_CONTROL ON\nexecute uploaded controller\nCTRL=3",
+    fillcolor="#FCE8E6"
+  ];
+
+  stop [
+    label="SET_CONTROL OFF\nsafe stop\nDUTY=0",
+    fillcolor="#FCE8E6"
+  ];
+
+  host -> begin [label="runtime command"];
+  begin -> chunks [label="start upload"];
+  chunks -> endpkg [label="all chunks"];
+  endpkg -> validate [label="verify"];
+  validate -> buffer [label="available package"];
+  buffer -> wamr [label="LOAD_UPLOADED_PID_RUNTIME"];
+  wamr -> runtime_valid [label="CHECK_UPLOADED_RUNTIME"];
+  runtime_valid -> switch_ctrl [label="valid runtime"];
+  switch_ctrl -> run [label="selected"];
+  run -> stop [label="shutdown / rollback"];
+
+  abi [
+    label="Boundary:\nABI-compatible controllers only\ncontroller_update(speed,target,prev_duty) → duty",
+    shape=note,
+    fillcolor="#F1F3F4"
+  ];
+
+  abi -> wamr [style=dashed, label="ABI requirement"];
+}

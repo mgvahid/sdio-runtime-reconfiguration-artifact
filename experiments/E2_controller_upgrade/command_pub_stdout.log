@@ -1,0 +1,126 @@
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE COMMAND_SAFE')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE NORMAL')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER PID')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 70')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_PACKAGE_UPLOAD')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_UPLOADED_PACKAGE')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='UNLOAD_UPLOADED_PID_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='LOAD_UPLOADED_PID_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='CHECK_UPLOADED_RUNTIME')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROLLER UPLOADED_PID')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_TARGET 70')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL ON')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SET_CONTROL OFF')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_RUNTIME_MIN')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='APPLY_COMM_PROFILE COMMAND_SAFE')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_COMM_STATUS')
+
+publisher: beginning loop
+publishing #1: std_msgs.msg.String(data='SHOW_STATE_DEBUG')
+

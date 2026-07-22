@@ -1,0 +1,81 @@
+diff --git a/apps/sdio_motor_telemetry/CMakeLists.txt b/apps/sdio_motor_telemetry/CMakeLists.txt
+index 22d78be..89f845c 100644
+--- a/apps/sdio_motor_telemetry/CMakeLists.txt
++++ b/apps/sdio_motor_telemetry/CMakeLists.txt
+@@ -12,6 +12,8 @@ project(microrosapp C CXX)
+ 
+ if(DEFINED SDIO_NODE_VARIANT_FILE)
+     include(${SDIO_NODE_VARIANT_FILE})
++elseif(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/build_variants/local_node_variant.cmake")
++    include("${CMAKE_CURRENT_SOURCE_DIR}/build_variants/local_node_variant.cmake")
+ endif()
+ 
+ set(microros_src_dir   ${MICRO_ROS_FIRMWARE_DIR}/zephyr_apps/microros_extensions)
+diff --git a/apps/sdio_motor_telemetry/build_variants/mcu42.cmake b/apps/sdio_motor_telemetry/build_variants/mcu42.cmake
+index d2c3efd..d0f4b9d 100644
+--- a/apps/sdio_motor_telemetry/build_variants/mcu42.cmake
++++ b/apps/sdio_motor_telemetry/build_variants/mcu42.cmake
+@@ -1 +1,5 @@
+ set(SDIO_NODE_VARIANT "mcu42" CACHE STRING "SDIO node variant" FORCE)
++
++add_compile_definitions(
++    SDIO_CLIENT_KEY=0xA042
++)
+diff --git a/apps/sdio_motor_telemetry/src/app/app_init.c b/apps/sdio_motor_telemetry/src/app/app_init.c
+index 6818b74..525fa4e 100644
+--- a/apps/sdio_motor_telemetry/src/app/app_init.c
++++ b/apps/sdio_motor_telemetry/src/app/app_init.c
+@@ -69,9 +69,12 @@ int sdio_app_ros_init(
+         app_allocator
+     ));
+ 
++    rmw_init_options_t *rmw_options =
++        rcl_init_options_get_rmw_init_options(&init_options);
++
+     APP_RCCHECK(rmw_uros_options_set_client_key(
+         SDIO_CLIENT_KEY,
+-        &init_options
++        rmw_options
+     ));
+ 
+     APP_RCCHECK(rclc_support_init_with_options(
+diff --git a/apps/sdio_motor_telemetry/src/deployment/communication_profile.c b/apps/sdio_motor_telemetry/src/deployment/communication_profile.c
+index 99fbbdf..95227a6 100644
+--- a/apps/sdio_motor_telemetry/src/deployment/communication_profile.c
++++ b/apps/sdio_motor_telemetry/src/deployment/communication_profile.c
+@@ -16,16 +16,17 @@ typedef struct {
+ extern int dmpc_enabled;
+ 
+ static CommunicationProfileEntry communication_profiles[] = {
+-    {"NORMAL", 1, 1, 1},
+-    {"SILENT", 0, 0, 1},
+-    {"DEBUG", 1, 1, 1},
++    {"COMMAND_SAFE", 0, 1, 0},
++    {"NORMAL", 1, 1, 0},
++    {"SILENT", 0, 0, 0},
++    {"DEBUG", 1, 1, 0},
+     {"DMPC", 1, 1, 1}
+ };
+ 
+ static const int communication_profile_count =
+     sizeof(communication_profiles) / sizeof(communication_profiles[0]);
+ 
+-static const char *active_communication_profile = "NORMAL";
++static const char *active_communication_profile = "COMMAND_SAFE";
+ 
+ static CommunicationProfileEntry *find_communication_profile(const char *name)
+ {
+@@ -46,11 +47,10 @@ typedef struct {
+ } EndpointRegistryEntry;
+ 
+ static EndpointRegistryEntry endpoint_registry[] = {
+-    {"PUB", SDIO_TELEMETRY_TOPIC, 1, 0},
++    {"PUB", SDIO_TELEMETRY_TOPIC, 0, 0},
+     {"PUB", SDIO_EVENT_TOPIC, 1, 0},
+-    {"PUB", SDIO_PREDICTION_TOPIC, 1, 0},
++    {"PUB", SDIO_PREDICTION_TOPIC, 0, 0},
+     {"SUB", SDIO_CONFIG_TOPIC, 1, 1},
+-
+ };
+ 
+ static const int endpoint_registry_count =
