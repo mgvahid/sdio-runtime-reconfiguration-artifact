@@ -15,7 +15,7 @@ and retained result summaries.
 ## Release metadata
 
 - GitHub repository:
-  https://github.com/mgvahid/sdio-runtime-reconfiguration-artifact
+  https://github.com/mgvahid/sdio-runtime-reconfiguration
 - Version: v1.0-submission
 - Artifact size: approximately 11 MiB for the unpacked evidence payload,
   excluding the generated release tarball.
