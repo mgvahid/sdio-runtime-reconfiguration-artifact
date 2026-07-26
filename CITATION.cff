@@ -3,7 +3,7 @@ message: "If you use this artifact, please cite it using the metadata below."
 title: "SD-I/O: Actuation-Gated Runtime Reconfiguration for Embedded Control Nodes — Artifact"
 version: "v1.0-submission"
 date-released: "2026-07-22"
-url: "https://github.com/mgvahid/sdio-runtime-reconfiguration-artifact"
+url: "https://github.com/ProSoDiAC/sdio-runtime-reconfiguration"
 authors:
   - given-names: "Mohammad"
     family-names: "Ghavidel Vahid"
